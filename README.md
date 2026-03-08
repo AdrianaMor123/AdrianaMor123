@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Moraru Adriana 👋
 
 🎓 2nd year student at **Facultatea de Inginerie Electrică și Calculatoare**  
 📍 Universitatea Transilvania, Brașov  
@@ -38,10 +38,3 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-
-
-
-
-
-
-*"First, solve the problem. Then, write the code." – John Johnson*
