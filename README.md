@@ -15,7 +15,7 @@
 
 ## 🔭 What I'm Working On
 
-- 🍕 A full-stack **Food Delivery Web App** built with the **MERN stack** (MongoDB, Express, React, Node.js)
+- A full-stack **Study app STUDDLE** built with the **MERN stack** (MongoDB, Express, React, Node.js)
 
 ---
 
